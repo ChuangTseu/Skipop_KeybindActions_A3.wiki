@@ -1,4 +1,4 @@
-<a href="#SKP_KBA_fnc_addCategory">**#**</a> **SKP_KBA_fnc_addCategory** :
+<a name="user-content-SKP_KBA_fnc_addCategory" href="#SKP_KBA_fnc_addCategory">**#**</a> **SKP_KBA_fnc_addCategory** :
 
 Creates a category.
 
@@ -12,7 +12,7 @@ The function single argument is :
 "Admin" call SKP_KBA_fnc_addCategory;
 ```
 
-<a href="#SKP_KBA_fnc_categoryAddPressKeybindAction">**#**</a> **SKP_KBA_fnc_categoryAddPressKeybindAction** :
+<a name="user-content-SKP_KBA_fnc_categoryAddPressKeybindAction" href="#SKP_KBA_fnc_categoryAddPressKeybindAction">**#**</a> **SKP_KBA_fnc_categoryAddPressKeybindAction** :
 
 Adds a Press keybind action to a category.
 
@@ -30,7 +30,7 @@ The function arguments are :
 ```sqf
 ```
 
-<a href="#SKP_KBA_fnc_categoryAddHoldKeybindAction">**#**</a> **SKP_KBA_fnc_categoryAddHoldKeybindAction** :
+<a name="user-content-SKP_KBA_fnc_categoryAddHoldKeybindAction" href="#SKP_KBA_fnc_categoryAddHoldKeybindAction">**#**</a> **SKP_KBA_fnc_categoryAddHoldKeybindAction** :
 
 Adds a Hold keybind action to a category.
 
@@ -48,7 +48,7 @@ The function arguments are :
 ```sqf
 ```
 
-<a href="#SKP_KBA_fnc_categoryRemoveKeybindAction">**#**</a> **SKP_KBA_fnc_categoryRemoveKeybindAction** :
+<a name="user-content-SKP_KBA_fnc_categoryRemoveKeybindAction" href="#SKP_KBA_fnc_categoryRemoveKeybindAction">**#**</a> **SKP_KBA_fnc_categoryRemoveKeybindAction** :
 
 Removes a keybind action (whatever type) from a category.
 
@@ -61,7 +61,7 @@ The function arguments are :
 ```sqf
 ```
 
-<a href="#SKP_KBA_fnc_addInvisiblePressKeybindAction">**#**</a> **SKP_KBA_fnc_addInvisiblePressKeybindAction** :
+<a name="user-content-SKP_KBA_fnc_addInvisiblePressKeybindAction" href="#SKP_KBA_fnc_addInvisiblePressKeybindAction">**#**</a> **SKP_KBA_fnc_addInvisiblePressKeybindAction** :
 
 Adds a Press INVISIBLE keybind action.
 
@@ -80,7 +80,7 @@ The function single argument is :
 ```sqf
 ```
 
-<a href="#SKP_KBA_fnc_addInvisibleHoldKeybindAction">**#**</a> **SKP_KBA_fnc_addInvisibleHoldKeybindAction** :
+<a name="user-content-SKP_KBA_fnc_addInvisibleHoldKeybindAction" href="#SKP_KBA_fnc_addInvisibleHoldKeybindAction">**#**</a> **SKP_KBA_fnc_addInvisibleHoldKeybindAction** :
 
 Adds a Hold INVISIBLE keybind action.
 
@@ -99,7 +99,7 @@ The function single argument is :
 ```sqf
 ```
 
-<a href="#SKP_KBA_fnc_removeInvisibleKeybindAction">**#**</a> **SKP_KBA_fnc_removeInvisibleKeybindAction** :
+<a name="user-content-SKP_KBA_fnc_removeInvisibleKeybindAction" href="#SKP_KBA_fnc_removeInvisibleKeybindAction">**#**</a> **SKP_KBA_fnc_removeInvisibleKeybindAction** :
 
 Removes an INVISIBLE keybind action (whatever type).
 
@@ -111,7 +111,7 @@ The function single argument is :
 ```sqf
 ```
 
-<a href="#SKP_KBA_fnc_commit">**#**</a> **SKP_KBA_fnc_commit** :
+<a name="user-content-SKP_KBA_fnc_commit" href="#SKP_KBA_fnc_commit">**#**</a> **SKP_KBA_fnc_commit** :
 
 Commits all the modification made to the various keybind actions (adding, removing, modifying).
 
@@ -133,7 +133,7 @@ The function has no arguments
 call SKP_KBA_fnc_commit;
 ```
 
-<a href="#SKP_KBA_fnc_getUserConfig">**#**</a> **SKP_KBA_fnc_getUserConfig** :
+<a name="user-content-SKP_KBA_fnc_getUserConfig" href="#SKP_KBA_fnc_getUserConfig">**#**</a> **SKP_KBA_fnc_getUserConfig** :
 
 Returns the user config for this SKP_KBA session in the form of a single big array.
 
@@ -146,7 +146,7 @@ The function has no arguments
 ```sqf
 ```
 
-<a href="#SKP_KBA_fnc_setUserConfig">**#**</a> **SKP_KBA_fnc_setUserConfig** :
+<a name="user-content-SKP_KBA_fnc_setUserConfig" href="#SKP_KBA_fnc_setUserConfig">**#**</a> **SKP_KBA_fnc_setUserConfig** :
 
 Applies the given user config to the currently set keybind actions.
 
@@ -158,7 +158,7 @@ The function single argument is :
 ```sqf
 ```
 
-<a href="#SKP_KBA_fnc_addCategory">**#**</a> **SKP_KBA_fnc_addCategory** :
+<a name="user-content-SKP_KBA_fnc_addCategory" href="#SKP_KBA_fnc_addCategory">**#**</a> **SKP_KBA_fnc_addCategory** :
 
 Opens the GUI Editor as a dialog.
 
