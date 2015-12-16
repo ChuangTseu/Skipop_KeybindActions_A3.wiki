@@ -1,3 +1,37 @@
+
+Categories
+
+* [SKP_KBA_fnc_addCategory](../wiki/API-Reference#SKP_KBA_fnc_addCategory)
+
+
+Keybind Actions
+
+* [SKP_KBA_fnc_categoryAddPressKeybindAction](../wiki/API-Reference#SKP_KBA_fnc_categoryAddPressKeybindAction)
+* [SKP_KBA_fnc_categoryAddHoldKeybindAction](../wiki/API-Reference#SKP_KBA_fnc_categoryAddHoldKeybindAction)
+* [SKP_KBA_fnc_categoryRemoveKeybindAction](../wiki/API-Reference#SKP_KBA_fnc_categoryRemoveKeybindAction)
+* [SKP_KBA_fnc_addInvisiblePressKeybindAction](../wiki/API-Reference#SKP_KBA_fnc_addInvisiblePressKeybindAction)
+* [SKP_KBA_fnc_addInvisibleHoldKeybindAction](../wiki/API-Reference#SKP_KBA_fnc_addInvisibleHoldKeybindAction)
+* [SKP_KBA_fnc_removeInvisibleKeybindAction](../wiki/API-Reference#SKP_KBA_fnc_removeInvisibleKeybindAction)
+
+
+Global State
+
+* [SKP_KBA_fnc_commit](../wiki/API-Reference#SKP_KBA_fnc_commit)
+
+
+Save and Restore
+
+* [SKP_KBA_fnc_getUserConfig](../wiki/API-Reference#SKP_KBA_fnc_getUserConfig)
+* [SKP_KBA_fnc_setUserConfig](../wiki/API-Reference#SKP_KBA_fnc_setUserConfig)
+
+
+GUI Editor
+
+* [SKP_KBA_fnc_openDialog](../wiki/API-Reference#SKP_KBA_fnc_openDialog)
+
+
+# Categories
+
 <a name="user-content-SKP_KBA_fnc_addCategory" href="#SKP_KBA_fnc_addCategory">**#**</a> **SKP_KBA_fnc_addCategory** :
 
 Creates a category.
@@ -11,6 +45,8 @@ The function single argument is :
 "Game" call SKP_KBA_fnc_addCategory;
 "Admin" call SKP_KBA_fnc_addCategory;
 ```
+
+# Keybind Actions
 
 <a name="user-content-SKP_KBA_fnc_categoryAddPressKeybindAction" href="#SKP_KBA_fnc_categoryAddPressKeybindAction">**#**</a> **SKP_KBA_fnc_categoryAddPressKeybindAction** :
 
@@ -111,6 +147,8 @@ The function single argument is :
 ```sqf
 ```
 
+# Global State
+
 <a name="user-content-SKP_KBA_fnc_commit" href="#SKP_KBA_fnc_commit">**#**</a> **SKP_KBA_fnc_commit** :
 
 Commits all the modification made to the various keybind actions (adding, removing, modifying).
@@ -132,6 +170,8 @@ The function has no arguments
 
 call SKP_KBA_fnc_commit;
 ```
+
+# Save and Restore
 
 <a name="user-content-SKP_KBA_fnc_getUserConfig" href="#SKP_KBA_fnc_getUserConfig">**#**</a> **SKP_KBA_fnc_getUserConfig** :
 
@@ -158,7 +198,9 @@ The function single argument is :
 ```sqf
 ```
 
-<a name="user-content-SKP_KBA_fnc_addCategory" href="#SKP_KBA_fnc_addCategory">**#**</a> **SKP_KBA_fnc_addCategory** :
+# GUI Editor
+
+<a name="user-content-SKP_KBA_fnc_openDialog" href="#SKP_KBA_fnc_openDialog">**#**</a> **SKP_KBA_fnc_openDialog** :
 
 Opens the GUI Editor as a dialog.
 
